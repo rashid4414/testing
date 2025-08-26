@@ -1,0 +1,109 @@
+body{
+    background-color: beige;
+}
+
+.box1{
+    background-color: red;
+    width: 160px;
+    height: 50px;
+    border-radius: 5px;
+
+    animation-name: leftmovement;
+    animation-duration: 2s;
+    animation-delay: 1s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-timing-function: ease;
+    position: relative;
+}
+@keyframes leftmovement{
+    from{
+        left: 0px;
+        top: 0px;
+    
+    }
+
+    to{
+        left: 1350px;
+        top: 0px;
+
+    }
+    
+}
+
+.box2{
+    background-color: blue;
+    width: 20px;
+    height: 20px;
+    border-radius: 100px;
+
+    animation-name: circle;
+    animation-duration: 2s;
+    animation-delay: 1s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-timing-function: ease;
+    position: relative;
+
+
+}
+
+@keyframes circle{
+
+    0%{
+        left:0px;
+        top:0px;
+    }
+    25%{
+        left:540px;
+        top: 600px;
+    }
+    50%{
+        left:1100px;
+        top:0px;
+    }
+    75%{
+        left:1300px;
+        top: 600px; ;
+    }
+    100%{
+        left:1500px ;
+        top:0px;
+    }
+        
+
+    }
+
+    
+
+
+
+.box3{
+    background-color: red;
+    width: 160px;
+    height: 50px;
+    border-radius: 5px;
+    margin-top: 600px;
+
+    animation-name:bottom;
+    animation-duration: 2s;
+    animation-delay: 1s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-timing-function: ease;
+    position: relative;
+}
+
+    @keyframes bottom{
+    from{
+        left: 0px;
+        top: 0px;
+    
+    }
+
+    to{
+        left: 1350px;
+        top: 0px;
+
+    }
+}
